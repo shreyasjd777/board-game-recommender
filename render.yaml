@@ -1,0 +1,29 @@
+# Render Blueprint for the FastAPI backend (free plan).
+# Render dashboard > New > Blueprint > pick this repo. It reads this file,
+# then asks for the two values marked sync: false.
+services:
+  - type: web
+    name: board-game-api
+    runtime: python
+    plan: free
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn api.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      # Supabase dashboard > Connect > "Session pooler" string, password filled in.
+      - key: DATABASE_URL
+        sync: false
+      # Your Vercel address, e.g. https://board-game-recommender.vercel.app
+      # (comma-separate several). Set it after the frontend is deployed.
+      - key: ALLOWED_ORIGINS
+        sync: false
+      - key: ENABLE_SCRAPERS
+        value: "true"
+      - key: SCRAPER_USER_AGENT
+        value: BoardGameRecommenderBot/0.1
+      - key: SCRAPER_MIN_DELAY_SECONDS
+        value: "5"
+      - key: PRICE_CACHE_HOURS
+        value: "24"

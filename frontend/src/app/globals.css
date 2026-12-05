@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+:root {
+  --background: #faf7f2;
+  --foreground: #1f1b16;
+  --card: #ffffff;
+  --muted: #6b6259;
+  --line: #e6dfd4;
+  --accent: #b4441f;
+  --accent-soft: #fbe9e1;
+  --deal: #1d7a46;
+  --deal-soft: #e3f4ea;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #16130f;
+    --foreground: #f1ebe2;
+    --card: #211d18;
+    --muted: #a99d90;
+    --line: #3a332b;
+    --accent: #f08a5d;
+    --accent-soft: #3a2419;
+    --deal: #5fd195;
+    --deal-soft: #183424;
+  }
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-deal: var(--deal);
+  --color-deal-soft: var(--deal-soft);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}

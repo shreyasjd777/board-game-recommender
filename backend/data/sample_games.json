@@ -1,0 +1,1695 @@
+{
+ "_note": "Approximate sample data for development only, written by hand. Replaced by the BGG XML API pull (Phase 3). Ratings, ranks and weights are rough, not live BGG values.",
+ "games": [
+  {
+   "bgg_id": 13,
+   "name": "Catan",
+   "year": 1995,
+   "min_players": 3,
+   "max_players": 4,
+   "best_players": [
+    4
+   ],
+   "min_time": 60,
+   "max_time": 120,
+   "weight": 2.29,
+   "avg_rating": 7.1,
+   "bayes_rating": 6.9,
+   "bgg_rank": 560,
+   "num_ratings": 120000,
+   "image_url": null,
+   "description": "Settle an island, trade resources and build roads and cities.",
+   "mechanics": [
+    "Dice Rolling",
+    "Hexagonal Grid",
+    "Trading",
+    "Network and Route Building",
+    "Negotiation"
+   ],
+   "categories": [
+    "Economic",
+    "Negotiation"
+   ]
+  },
+  {
+   "bgg_id": 822,
+   "name": "Carcassonne",
+   "year": 2000,
+   "min_players": 2,
+   "max_players": 5,
+   "best_players": [
+    2
+   ],
+   "min_time": 30,
+   "max_time": 45,
+   "weight": 1.89,
+   "avg_rating": 7.4,
+   "bayes_rating": 7.3,
+   "bgg_rank": 230,
+   "num_ratings": 125000,
+   "image_url": null,
+   "description": "Draw and place tiles to build a medieval landscape and score features.",
+   "mechanics": [
+    "Tile Placement",
+    "Area Majority / Influence"
+   ],
+   "categories": [
+    "City Building",
+    "Medieval",
+    "Territory Building"
+   ]
+  },
+  {
+   "bgg_id": 9209,
+   "name": "Ticket to Ride",
+   "year": 2004,
+   "min_players": 2,
+   "max_players": 5,
+   "best_players": [
+    4
+   ],
+   "min_time": 30,
+   "max_time": 60,
+   "weight": 1.83,
+   "avg_rating": 7.4,
+   "bayes_rating": 7.3,
+   "bgg_rank": 250,
+   "num_ratings": 95000,
+   "image_url": null,
+   "description": "Collect train cards and claim railway routes across the map.",
+   "mechanics": [
+    "Set Collection",
+    "Hand Management",
+    "Network and Route Building"
+   ],
+   "categories": [
+    "Trains"
+   ]
+  },
+  {
+   "bgg_id": 30549,
+   "name": "Pandemic",
+   "year": 2008,
+   "min_players": 2,
+   "max_players": 4,
+   "best_players": [
+    4
+   ],
+   "min_time": 45,
+   "max_time": 45,
+   "weight": 2.4,
+   "avg_rating": 7.5,
+   "bayes_rating": 7.4,
+   "bgg_rank": 150,
+   "num_ratings": 130000,
+   "image_url": null,
+   "description": "Work together to treat outbreaks and cure four diseases.",
+   "mechanics": [
+    "Cooperative Game",
+    "Hand Management",
+    "Point to Point Movement",
+    "Set Collection"
+   ],
+   "categories": [
+    "Medical"
+   ]
+  },
+  {
+   "bgg_id": 266192,
+   "name": "Wingspan",
+   "year": 2019,
+   "min_players": 1,
+   "max_players": 5,
+   "best_players": [
+    3
+   ],
+   "min_time": 40,
+   "max_time": 70,
+   "weight": 2.48,
+   "avg_rating": 8.0,
+   "bayes_rating": 7.9,
+   "bgg_rank": 40,
+   "num_ratings": 95000,
+   "image_url": null,
+   "description": "Attract birds to your wildlife preserve and build an engine of abilities.",
+   "mechanics": [
+    "Set Collection",
+    "Hand Management",
+    "Engine Building",
+    "Dice Rolling"
+   ],
+   "categories": [
+    "Animals",
+    "Card Game",
+    "Educational"
+   ]
+  },
+  {
+   "bgg_id": 230802,
+   "name": "Azul",
+   "year": 2017,
+   "min_players": 2,
+   "max_players": 4,
+   "best_players": [
+    2
+   ],
+   "min_time": 30,
+   "max_time": 45,
+   "weight": 1.76,
+   "avg_rating": 7.7,
+   "bayes_rating": 7.6,
+   "bgg_rank": 90,
+   "num_ratings": 100000,
+   "image_url": null,
+   "description": "Draft colorful tiles and arrange them to decorate a palace wall.",
+   "mechanics": [
+    "Pattern Building",
+    "Set Collection",
+    "Tile Placement",
+    "Open Drafting"
+   ],
+   "categories": [
+    "Abstract Strategy",
+    "Puzzle"
+   ]
+  },
+  {
+   "bgg_id": 178900,
+   "name": "Codenames",
+   "year": 2015,
+   "min_players": 2,
+   "max_players": 8,
+   "best_players": [
+    6
+   ],
+   "min_time": 15,
+   "max_time": 15,
+   "weight": 1.27,
+   "avg_rating": 7.5,
+   "bayes_rating": 7.4,
+   "bgg_rank": 130,
+   "num_ratings": 105000,
+   "image_url": null,
+   "description": "Give one-word clues so your team can find its secret agents.",
+   "mechanics": [
+    "Team-Based Game",
+    "Communication Limits",
+    "Deduction"
+   ],
+   "categories": [
+    "Party Game",
+    "Word Game",
+    "Card Game",
+    "Spies/Secret Agents"
+   ]
+  },
+  {
+   "bgg_id": 68448,
+   "name": "7 Wonders",
+   "year": 2010,
+   "min_players": 2,
+   "max_players": 7,
+   "best_players": [
+    4
+   ],
+   "min_time": 30,
+   "max_time": 30,
+   "weight": 2.32,
+   "avg_rating": 7.7,
+   "bayes_rating": 7.6,
+   "bgg_rank": 100,
+   "num_ratings": 100000,
+   "image_url": null,
+   "description": "Draft cards over three ages to grow an ancient civilization.",
+   "mechanics": [
+    "Open Drafting",
+    "Hand Management",
+    "Set Collection",
+    "Simultaneous Action Selection"
+   ],
+   "categories": [
+    "Ancient",
+    "Card Game",
+    "City Building",
+    "Civilization"
+   ]
+  },
+  {
+   "bgg_id": 148228,
+   "name": "Splendor",
+   "year": 2014,
+   "min_players": 2,
+   "max_players": 4,
+   "best_players": [
+    3
+   ],
+   "min_time": 30,
+   "max_time": 30,
+   "weight": 1.79,
+   "avg_rating": 7.4,
+   "bayes_rating": 7.3,
+   "bgg_rank": 200,
+   "num_ratings": 80000,
+   "image_url": null,
+   "description": "Collect gems and buy development cards as a Renaissance merchant.",
+   "mechanics": [
+    "Set Collection",
+    "Engine Building",
+    "Open Drafting"
+   ],
+   "categories": [
+    "Card Game",
+    "Economic",
+    "Renaissance"
+   ]
+  },
+  {
+   "bgg_id": 167791,
+   "name": "Terraforming Mars",
+   "year": 2016,
+   "min_players": 1,
+   "max_players": 5,
+   "best_players": [
+    3
+   ],
+   "min_time": 120,
+   "max_time": 120,
+   "weight": 3.26,
+   "avg_rating": 8.4,
+   "bayes_rating": 8.2,
+   "bgg_rank": 7,
+   "num_ratings": 110000,
+   "image_url": null,
+   "description": "Corporations compete to make Mars habitable.",
+   "mechanics": [
+    "Engine Building",
+    "Hand Management",
+    "Tile Placement",
+    "Card Play Conflict Resolution"
+   ],
+   "categories": [
+    "Economic",
+    "Science Fiction",
+    "Territory Building"
+   ]
+  },
+  {
+   "bgg_id": 174430,
+   "name": "Gloomhaven",
+   "year": 2017,
+   "min_players": 1,
+   "max_players": 4,
+   "best_players": [
+    3
+   ],
+   "min_time": 60,
+   "max_time": 120,
+   "weight": 3.91,
+   "avg_rating": 8.6,
+   "bayes_rating": 8.3,
+   "bgg_rank": 4,
+   "num_ratings": 65000,
+   "image_url": null,
+   "description": "A cooperative dungeon-crawling campaign with card-driven combat.",
+   "mechanics": [
+    "Cooperative Game",
+    "Hand Management",
+    "Campaign / Battle Card Driven",
+    "Grid Movement"
+   ],
+   "categories": [
+    "Adventure",
+    "Fantasy",
+    "Exploration",
+    "Fighting"
+   ]
+  },
+  {
+   "bgg_id": 224517,
+   "name": "Brass: Birmingham",
+   "year": 2018,
+   "min_players": 2,
+   "max_players": 4,
+   "best_players": [
+    3,
+    4
+   ],
+   "min_time": 60,
+   "max_time": 120,
+   "weight": 3.86,
+   "avg_rating": 8.6,
+   "bayes_rating": 8.4,
+   "bgg_rank": 1,
+   "num_ratings": 50000,
+   "image_url": null,
+   "description": "Build an industrial empire in 18th and 19th century England.",
+   "mechanics": [
+    "Hand Management",
+    "Network and Route Building",
+    "Loans",
+    "Market"
+   ],
+   "categories": [
+    "Economic",
+    "Industry / Manufacturing",
+    "Transportation"
+   ]
+  },
+  {
+   "bgg_id": 162886,
+   "name": "Spirit Island",
+   "year": 2017,
+   "min_players": 1,
+   "max_players": 4,
+   "best_players": [
+    2
+   ],
+   "min_time": 90,
+   "max_time": 120,
+   "weight": 4.06,
+   "avg_rating": 8.3,
+   "bayes_rating": 8.1,
+   "bgg_rank": 15,
+   "num_ratings": 55000,
+   "image_url": null,
+   "description": "Island spirits work together to drive off colonizing invaders.",
+   "mechanics": [
+    "Cooperative Game",
+    "Hand Management",
+    "Variable Player Powers",
+    "Area Majority / Influence"
+   ],
+   "categories": [
+    "Fantasy",
+    "Territory Building"
+   ]
+  },
+  {
+   "bgg_id": 36218,
+   "name": "Dominion",
+   "year": 2008,
+   "min_players": 2,
+   "max_players": 4,
+   "best_players": [
+    3
+   ],
+   "min_time": 30,
+   "max_time": 30,
+   "weight": 2.35,
+   "avg_rating": 7.6,
+   "bayes_rating": 7.5,
+   "bgg_rank": 110,
+   "num_ratings": 90000,
+   "image_url": null,
+   "description": "The game that started deck building: grow your realm card by card.",
+   "mechanics": [
+    "Deck, Bag, and Pool Building",
+    "Hand Management",
+    "Take That"
+   ],
+   "categories": [
+    "Card Game",
+    "Medieval"
+   ]
+  },
+  {
+   "bgg_id": 31260,
+   "name": "Agricola",
+   "year": 2007,
+   "min_players": 1,
+   "max_players": 5,
+   "best_players": [
+    4
+   ],
+   "min_time": 30,
+   "max_time": 150,
+   "weight": 3.63,
+   "avg_rating": 7.9,
+   "bayes_rating": 7.8,
+   "bgg_rank": 45,
+   "num_ratings": 85000,
+   "image_url": null,
+   "description": "Grow a 17th century farm while keeping your family fed.",
+   "mechanics": [
+    "Worker Placement",
+    "Hand Management",
+    "Variable Set-up"
+   ],
+   "categories": [
+    "Economic",
+    "Farming"
+   ]
+  },
+  {
+   "bgg_id": 3076,
+   "name": "Puerto Rico",
+   "year": 2002,
+   "min_players": 3,
+   "max_players": 5,
+   "best_players": [
+    4
+   ],
+   "min_time": 90,
+   "max_time": 150,
+   "weight": 3.27,
+   "avg_rating": 8.0,
+   "bayes_rating": 7.8,
+   "bgg_rank": 55,
+   "num_ratings": 75000,
+   "image_url": null,
+   "description": "Run a colonial plantation and ship goods to the Old World.",
+   "mechanics": [
+    "Role Selection",
+    "Tile Placement",
+    "Variable Phase Order"
+   ],
+   "categories": [
+    "City Building",
+    "Economic",
+    "Farming"
+   ]
+  },
+  {
+   "bgg_id": 2651,
+   "name": "Power Grid",
+   "year": 2004,
+   "min_players": 2,
+   "max_players": 6,
+   "best_players": [
+    4,
+    5
+   ],
+   "min_time": 120,
+   "max_time": 120,
+   "weight": 3.26,
+   "avg_rating": 7.8,
+   "bayes_rating": 7.6,
+   "bgg_rank": 80,
+   "num_ratings": 65000,
+   "image_url": null,
+   "description": "Bid on power plants and supply cities with electricity.",
+   "mechanics": [
+    "Auction / Bidding",
+    "Network and Route Building",
+    "Market"
+   ],
+   "categories": [
+    "Economic",
+    "Industry / Manufacturing"
+   ]
+  },
+  {
+   "bgg_id": 12333,
+   "name": "Twilight Struggle",
+   "year": 2005,
+   "min_players": 2,
+   "max_players": 2,
+   "best_players": [
+    2
+   ],
+   "min_time": 120,
+   "max_time": 180,
+   "weight": 3.59,
+   "avg_rating": 8.2,
+   "bayes_rating": 8.0,
+   "bgg_rank": 25,
+   "num_ratings": 50000,
+   "image_url": null,
+   "description": "Two-player Cold War struggle for global influence.",
+   "mechanics": [
+    "Area Majority / Influence",
+    "Campaign / Battle Card Driven",
+    "Hand Management",
+    "Dice Rolling"
+   ],
+   "categories": [
+    "Political",
+    "Wargame",
+    "Modern Warfare"
+   ]
+  },
+  {
+   "bgg_id": 169786,
+   "name": "Scythe",
+   "year": 2016,
+   "min_players": 1,
+   "max_players": 5,
+   "best_players": [
+    4
+   ],
+   "min_time": 90,
+   "max_time": 115,
+   "weight": 3.44,
+   "avg_rating": 8.2,
+   "bayes_rating": 8.0,
+   "bgg_rank": 20,
+   "num_ratings": 90000,
+   "image_url": null,
+   "description": "Alternate-history 1920s Europe: produce, expand and fight with mechs.",
+   "mechanics": [
+    "Area Majority / Influence",
+    "Variable Player Powers",
+    "Grid Movement"
+   ],
+   "categories": [
+    "Economic",
+    "Fighting",
+    "Science Fiction",
+    "Territory Building"
+   ]
+  },
+  {
+   "bgg_id": 199792,
+   "name": "Everdell",
+   "year": 2018,
+   "min_players": 1,
+   "max_players": 4,
+   "best_players": [
+    2
+   ],
+   "min_time": 40,
+   "max_time": 80,
+   "weight": 2.81,
+   "avg_rating": 8.0,
+   "bayes_rating": 7.8,
+   "bgg_rank": 50,
+   "num_ratings": 60000,
+   "image_url": null,
+   "description": "Build a woodland city of critters and constructions.",
+   "mechanics": [
+    "Worker Placement",
+    "Hand Management",
+    "Set Collection",
+    "Engine Building"
+   ],
+   "categories": [
+    "Animals",
+    "City Building",
+    "Fantasy"
+   ]
+  },
+  {
+   "bgg_id": 295947,
+   "name": "Cascadia",
+   "year": 2021,
+   "min_players": 1,
+   "max_players": 4,
+   "best_players": [
+    2,
+    3
+   ],
+   "min_time": 30,
+   "max_time": 45,
+   "weight": 1.84,
+   "avg_rating": 7.9,
+   "bayes_rating": 7.7,
+   "bgg_rank": 60,
+   "num_ratings": 55000,
+   "image_url": null,
+   "description": "Build a Pacific Northwest landscape and populate it with wildlife.",
+   "mechanics": [
+    "Tile Placement",
+    "Pattern Building",
+    "Open Drafting",
+    "Set Collection"
+   ],
+   "categories": [
+    "Animals",
+    "Environmental",
+    "Puzzle"
+   ]
+  },
+  {
+   "bgg_id": 163412,
+   "name": "Patchwork",
+   "year": 2014,
+   "min_players": 2,
+   "max_players": 2,
+   "best_players": [
+    2
+   ],
+   "min_time": 15,
+   "max_time": 30,
+   "weight": 1.62,
+   "avg_rating": 7.6,
+   "bayes_rating": 7.5,
+   "bgg_rank": 120,
+   "num_ratings": 70000,
+   "image_url": null,
+   "description": "Two players compete to build the most beautiful patchwork quilt.",
+   "mechanics": [
+    "Tile Placement",
+    "Pattern Building",
+    "Time Track"
+   ],
+   "categories": [
+    "Abstract Strategy",
+    "Puzzle"
+   ]
+  },
+  {
+   "bgg_id": 204583,
+   "name": "Kingdomino",
+   "year": 2016,
+   "min_players": 2,
+   "max_players": 4,
+   "best_players": [
+    2,
+    4
+   ],
+   "min_time": 15,
+   "max_time": 15,
+   "weight": 1.21,
+   "avg_rating": 7.3,
+   "bayes_rating": 7.2,
+   "bgg_rank": 280,
+   "num_ratings": 75000,
+   "image_url": null,
+   "description": "Connect domino-like tiles to build a kingdom.",
+   "mechanics": [
+    "Tile Placement",
+    "Pattern Building",
+    "Open Drafting"
+   ],
+   "categories": [
+    "Territory Building",
+    "Medieval"
+   ]
+  },
+  {
+   "bgg_id": 284083,
+   "name": "The Crew: The Quest for Planet Nine",
+   "year": 2019,
+   "min_players": 2,
+   "max_players": 5,
+   "best_players": [
+    4
+   ],
+   "min_time": 20,
+   "max_time": 20,
+   "weight": 1.98,
+   "avg_rating": 7.9,
+   "bayes_rating": 7.6,
+   "bgg_rank": 75,
+   "num_ratings": 45000,
+   "image_url": null,
+   "description": "A cooperative trick-taking game played across 50 missions.",
+   "mechanics": [
+    "Cooperative Game",
+    "Trick-taking",
+    "Communication Limits"
+   ],
+   "categories": [
+    "Card Game",
+    "Space Exploration",
+    "Science Fiction"
+   ]
+  },
+  {
+   "bgg_id": 98778,
+   "name": "Hanabi",
+   "year": 2010,
+   "min_players": 2,
+   "max_players": 5,
+   "best_players": [
+    4
+   ],
+   "min_time": 25,
+   "max_time": 25,
+   "weight": 1.69,
+   "avg_rating": 7.0,
+   "bayes_rating": 6.9,
+   "bgg_rank": 600,
+   "num_ratings": 75000,
+   "image_url": null,
+   "description": "Cooperate to put on a fireworks show without seeing your own cards.",
+   "mechanics": [
+    "Cooperative Game",
+    "Hand Management",
+    "Communication Limits",
+    "Memory"
+   ],
+   "categories": [
+    "Card Game",
+    "Deduction"
+   ]
+  },
+  {
+   "bgg_id": 129622,
+   "name": "Love Letter",
+   "year": 2012,
+   "min_players": 2,
+   "max_players": 4,
+   "best_players": [
+    4
+   ],
+   "min_time": 20,
+   "max_time": 20,
+   "weight": 1.17,
+   "avg_rating": 7.2,
+   "bayes_rating": 7.0,
+   "bgg_rank": 450,
+   "num_ratings": 95000,
+   "image_url": null,
+   "description": "Get your letter to the princess with a 16-card deck of risk and deduction.",
+   "mechanics": [
+    "Player Elimination",
+    "Hand Management",
+    "Deduction",
+    "Take That"
+   ],
+   "categories": [
+    "Card Game",
+    "Deduction",
+    "Renaissance"
+   ]
+  },
+  {
+   "bgg_id": 133473,
+   "name": "Sushi Go!",
+   "year": 2013,
+   "min_players": 2,
+   "max_players": 5,
+   "best_players": [
+    4
+   ],
+   "min_time": 15,
+   "max_time": 15,
+   "weight": 1.16,
+   "avg_rating": 7.0,
+   "bayes_rating": 6.9,
+   "bgg_rank": 650,
+   "num_ratings": 70000,
+   "image_url": null,
+   "description": "Pass hands of sushi cards and grab the best combos.",
+   "mechanics": [
+    "Set Collection",
+    "Closed Drafting",
+    "Hand Management"
+   ],
+   "categories": [
+    "Card Game"
+   ]
+  },
+  {
+   "bgg_id": 39856,
+   "name": "Dixit",
+   "year": 2008,
+   "min_players": 3,
+   "max_players": 6,
+   "best_players": [
+    6
+   ],
+   "min_time": 30,
+   "max_time": 30,
+   "weight": 1.21,
+   "avg_rating": 7.3,
+   "bayes_rating": 7.2,
+   "bgg_rank": 300,
+   "num_ratings": 80000,
+   "image_url": null,
+   "description": "Tell stories with dreamlike art and guess whose card is whose.",
+   "mechanics": [
+    "Voting",
+    "Storytelling",
+    "Simultaneous Action Selection"
+   ],
+   "categories": [
+    "Card Game",
+    "Humor",
+    "Party Game"
+   ]
+  },
+  {
+   "bgg_id": 262543,
+   "name": "Wavelength",
+   "year": 2019,
+   "min_players": 2,
+   "max_players": 12,
+   "best_players": [
+    6,
+    8
+   ],
+   "min_time": 30,
+   "max_time": 45,
+   "weight": 1.08,
+   "avg_rating": 7.3,
+   "bayes_rating": 7.1,
+   "bgg_rank": 380,
+   "num_ratings": 30000,
+   "image_url": null,
+   "description": "Teams read each other's minds to find a spot on a spectrum.",
+   "mechanics": [
+    "Team-Based Game",
+    "Communication Limits"
+   ],
+   "categories": [
+    "Party Game"
+   ]
+  },
+  {
+   "bgg_id": 254640,
+   "name": "Just One",
+   "year": 2018,
+   "min_players": 3,
+   "max_players": 7,
+   "best_players": [
+    6
+   ],
+   "min_time": 20,
+   "max_time": 20,
+   "weight": 1.05,
+   "avg_rating": 7.6,
+   "bayes_rating": 7.4,
+   "bgg_rank": 140,
+   "num_ratings": 45000,
+   "image_url": null,
+   "description": "Cooperative word clues where duplicate hints get cancelled.",
+   "mechanics": [
+    "Cooperative Game",
+    "Communication Limits",
+    "Voting"
+   ],
+   "categories": [
+    "Party Game",
+    "Word Game"
+   ]
+  },
+  {
+   "bgg_id": 128882,
+   "name": "The Resistance: Avalon",
+   "year": 2012,
+   "min_players": 5,
+   "max_players": 10,
+   "best_players": [
+    7,
+    8
+   ],
+   "min_time": 30,
+   "max_time": 30,
+   "weight": 1.75,
+   "avg_rating": 7.6,
+   "bayes_rating": 7.4,
+   "bgg_rank": 160,
+   "num_ratings": 55000,
+   "image_url": null,
+   "description": "Loyal servants of Arthur root out the hidden minions of Mordred.",
+   "mechanics": [
+    "Hidden Roles",
+    "Voting",
+    "Team-Based Game",
+    "Player Elimination"
+   ],
+   "categories": [
+    "Bluffing",
+    "Deduction",
+    "Party Game",
+    "Fantasy"
+   ]
+  },
+  {
+   "bgg_id": 147949,
+   "name": "One Night Ultimate Werewolf",
+   "year": 2014,
+   "min_players": 3,
+   "max_players": 10,
+   "best_players": [
+    7
+   ],
+   "min_time": 10,
+   "max_time": 10,
+   "weight": 1.34,
+   "avg_rating": 7.0,
+   "bayes_rating": 6.9,
+   "bgg_rank": 700,
+   "num_ratings": 50000,
+   "image_url": null,
+   "description": "A ten-minute werewolf game with no moderator and no elimination.",
+   "mechanics": [
+    "Hidden Roles",
+    "Voting",
+    "Variable Player Powers",
+    "Team-Based Game"
+   ],
+   "categories": [
+    "Bluffing",
+    "Deduction",
+    "Party Game",
+    "Horror"
+   ]
+  },
+  {
+   "bgg_id": 188834,
+   "name": "Secret Hitler",
+   "year": 2016,
+   "min_players": 5,
+   "max_players": 10,
+   "best_players": [
+    8
+   ],
+   "min_time": 45,
+   "max_time": 45,
+   "weight": 1.7,
+   "avg_rating": 7.6,
+   "bayes_rating": 7.4,
+   "bgg_rank": 170,
+   "num_ratings": 45000,
+   "image_url": null,
+   "description": "A social deduction game of liberals, fascists and a secret leader.",
+   "mechanics": [
+    "Hidden Roles",
+    "Voting",
+    "Team-Based Game",
+    "Player Elimination"
+   ],
+   "categories": [
+    "Bluffing",
+    "Deduction",
+    "Party Game",
+    "Political"
+   ]
+  },
+  {
+   "bgg_id": 92415,
+   "name": "Skull",
+   "year": 2011,
+   "min_players": 3,
+   "max_players": 6,
+   "best_players": [
+    5,
+    6
+   ],
+   "min_time": 15,
+   "max_time": 45,
+   "weight": 1.15,
+   "avg_rating": 7.2,
+   "bayes_rating": 7.0,
+   "bgg_rank": 420,
+   "num_ratings": 30000,
+   "image_url": null,
+   "description": "A pure bluffing game of flowers, skulls and bold bids.",
+   "mechanics": [
+    "Player Elimination",
+    "Push Your Luck",
+    "Betting and Bluffing"
+   ],
+   "categories": [
+    "Bluffing",
+    "Party Game"
+   ]
+  },
+  {
+   "bgg_id": 131357,
+   "name": "Coup",
+   "year": 2012,
+   "min_players": 2,
+   "max_players": 6,
+   "best_players": [
+    5
+   ],
+   "min_time": 15,
+   "max_time": 15,
+   "weight": 1.4,
+   "avg_rating": 7.0,
+   "bayes_rating": 6.9,
+   "bgg_rank": 620,
+   "num_ratings": 60000,
+   "image_url": null,
+   "description": "Bluff your way to power by claiming roles you may not have.",
+   "mechanics": [
+    "Player Elimination",
+    "Hidden Roles",
+    "Take That",
+    "Betting and Bluffing"
+   ],
+   "categories": [
+    "Bluffing",
+    "Card Game",
+    "Political"
+   ]
+  },
+  {
+   "bgg_id": 70323,
+   "name": "King of Tokyo",
+   "year": 2011,
+   "min_players": 2,
+   "max_players": 6,
+   "best_players": [
+    4,
+    5
+   ],
+   "min_time": 30,
+   "max_time": 30,
+   "weight": 1.49,
+   "avg_rating": 7.1,
+   "bayes_rating": 7.0,
+   "bgg_rank": 480,
+   "num_ratings": 85000,
+   "image_url": null,
+   "description": "Giant monsters roll dice and battle to rule Tokyo.",
+   "mechanics": [
+    "Dice Rolling",
+    "Player Elimination",
+    "Take That",
+    "Push Your Luck"
+   ],
+   "categories": [
+    "Dice",
+    "Fighting",
+    "Science Fiction"
+   ]
+  },
+  {
+   "bgg_id": 237182,
+   "name": "Root",
+   "year": 2018,
+   "min_players": 2,
+   "max_players": 4,
+   "best_players": [
+    4
+   ],
+   "min_time": 60,
+   "max_time": 90,
+   "weight": 3.8,
+   "avg_rating": 8.1,
+   "bayes_rating": 7.9,
+   "bgg_rank": 30,
+   "num_ratings": 50000,
+   "image_url": null,
+   "description": "Asymmetric woodland factions fight for control of the forest.",
+   "mechanics": [
+    "Area Majority / Influence",
+    "Variable Player Powers",
+    "Hand Management",
+    "Take That"
+   ],
+   "categories": [
+    "Animals",
+    "Wargame",
+    "Fantasy"
+   ]
+  },
+  {
+   "bgg_id": 170216,
+   "name": "Blood Rage",
+   "year": 2015,
+   "min_players": 2,
+   "max_players": 4,
+   "best_players": [
+    4
+   ],
+   "min_time": 60,
+   "max_time": 90,
+   "weight": 2.89,
+   "avg_rating": 8.0,
+   "bayes_rating": 7.8,
+   "bgg_rank": 65,
+   "num_ratings": 45000,
+   "image_url": null,
+   "description": "Viking clans fight for glory as Ragnarok approaches.",
+   "mechanics": [
+    "Area Majority / Influence",
+    "Closed Drafting",
+    "Player Elimination"
+   ],
+   "categories": [
+    "Fantasy",
+    "Fighting",
+    "Mythology"
+   ]
+  },
+  {
+   "bgg_id": 39463,
+   "name": "Cosmic Encounter",
+   "year": 2008,
+   "min_players": 3,
+   "max_players": 5,
+   "best_players": [
+    5
+   ],
+   "min_time": 60,
+   "max_time": 120,
+   "weight": 2.55,
+   "avg_rating": 7.6,
+   "bayes_rating": 7.4,
+   "bgg_rank": 180,
+   "num_ratings": 35000,
+   "image_url": null,
+   "description": "Alien races negotiate and battle to colonize the galaxy.",
+   "mechanics": [
+    "Negotiation",
+    "Variable Player Powers",
+    "Take That",
+    "Hand Management"
+   ],
+   "categories": [
+    "Bluffing",
+    "Negotiation",
+    "Science Fiction",
+    "Space Exploration"
+   ]
+  },
+  {
+   "bgg_id": 40692,
+   "name": "Small World",
+   "year": 2009,
+   "min_players": 2,
+   "max_players": 5,
+   "best_players": [
+    4
+   ],
+   "min_time": 40,
+   "max_time": 80,
+   "weight": 2.35,
+   "avg_rating": 7.2,
+   "bayes_rating": 7.1,
+   "bgg_rank": 330,
+   "num_ratings": 70000,
+   "image_url": null,
+   "description": "Fantasy races expand, decline and fight over a map too small for all.",
+   "mechanics": [
+    "Area Majority / Influence",
+    "Variable Player Powers",
+    "Take That"
+   ],
+   "categories": [
+    "Fantasy",
+    "Fighting",
+    "Territory Building"
+   ]
+  },
+  {
+   "bgg_id": 316554,
+   "name": "Dune: Imperium",
+   "year": 2020,
+   "min_players": 1,
+   "max_players": 4,
+   "best_players": [
+    3,
+    4
+   ],
+   "min_time": 60,
+   "max_time": 120,
+   "weight": 3.04,
+   "avg_rating": 8.4,
+   "bayes_rating": 8.2,
+   "bgg_rank": 8,
+   "num_ratings": 50000,
+   "image_url": null,
+   "description": "Deck building meets worker placement in the Dune universe.",
+   "mechanics": [
+    "Worker Placement",
+    "Deck, Bag, and Pool Building",
+    "Area Majority / Influence"
+   ],
+   "categories": [
+    "Science Fiction",
+    "Political"
+   ]
+  },
+  {
+   "bgg_id": 342942,
+   "name": "Ark Nova",
+   "year": 2021,
+   "min_players": 1,
+   "max_players": 4,
+   "best_players": [
+    2
+   ],
+   "min_time": 90,
+   "max_time": 150,
+   "weight": 3.76,
+   "avg_rating": 8.5,
+   "bayes_rating": 8.3,
+   "bgg_rank": 3,
+   "num_ratings": 50000,
+   "image_url": null,
+   "description": "Plan and build a modern, science-based zoo.",
+   "mechanics": [
+    "Hand Management",
+    "Tile Placement",
+    "Engine Building",
+    "Action Queue"
+   ],
+   "categories": [
+    "Animals",
+    "Economic",
+    "Environmental"
+   ]
+  },
+  {
+   "bgg_id": 193738,
+   "name": "Great Western Trail",
+   "year": 2016,
+   "min_players": 1,
+   "max_players": 4,
+   "best_players": [
+    3
+   ],
+   "min_time": 75,
+   "max_time": 150,
+   "weight": 3.7,
+   "avg_rating": 8.2,
+   "bayes_rating": 8.0,
+   "bgg_rank": 22,
+   "num_ratings": 40000,
+   "image_url": null,
+   "description": "Drive cattle across the plains to Kansas City.",
+   "mechanics": [
+    "Deck, Bag, and Pool Building",
+    "Hand Management",
+    "Point to Point Movement"
+   ],
+   "categories": [
+    "American West",
+    "Animals",
+    "Economic"
+   ]
+  },
+  {
+   "bgg_id": 124361,
+   "name": "Concordia",
+   "year": 2013,
+   "min_players": 2,
+   "max_players": 5,
+   "best_players": [
+    4
+   ],
+   "min_time": 90,
+   "max_time": 100,
+   "weight": 3.0,
+   "avg_rating": 8.1,
+   "bayes_rating": 7.9,
+   "bgg_rank": 35,
+   "num_ratings": 40000,
+   "image_url": null,
+   "description": "Build a trading network across the Roman Empire.",
+   "mechanics": [
+    "Hand Management",
+    "Network and Route Building",
+    "Market"
+   ],
+   "categories": [
+    "Ancient",
+    "Economic",
+    "Nautical"
+   ]
+  },
+  {
+   "bgg_id": 183394,
+   "name": "Viticulture Essential Edition",
+   "year": 2015,
+   "min_players": 1,
+   "max_players": 6,
+   "best_players": [
+    4
+   ],
+   "min_time": 45,
+   "max_time": 90,
+   "weight": 2.89,
+   "avg_rating": 8.1,
+   "bayes_rating": 7.9,
+   "bgg_rank": 28,
+   "num_ratings": 45000,
+   "image_url": null,
+   "description": "Run a Tuscan vineyard: plant, harvest and fill wine orders.",
+   "mechanics": [
+    "Worker Placement",
+    "Hand Management"
+   ],
+   "categories": [
+    "Economic",
+    "Farming"
+   ]
+  },
+  {
+   "bgg_id": 110327,
+   "name": "Lords of Waterdeep",
+   "year": 2012,
+   "min_players": 2,
+   "max_players": 5,
+   "best_players": [
+    4
+   ],
+   "min_time": 60,
+   "max_time": 120,
+   "weight": 2.45,
+   "avg_rating": 7.7,
+   "bayes_rating": 7.5,
+   "bgg_rank": 115,
+   "num_ratings": 70000,
+   "image_url": null,
+   "description": "Recruit adventurers to complete quests in a fantasy city.",
+   "mechanics": [
+    "Worker Placement",
+    "Set Collection",
+    "Take That"
+   ],
+   "categories": [
+    "Fantasy",
+    "City Building"
+   ]
+  },
+  {
+   "bgg_id": 84876,
+   "name": "The Castles of Burgundy",
+   "year": 2011,
+   "min_players": 2,
+   "max_players": 4,
+   "best_players": [
+    2
+   ],
+   "min_time": 30,
+   "max_time": 90,
+   "weight": 2.98,
+   "avg_rating": 8.1,
+   "bayes_rating": 7.9,
+   "bgg_rank": 18,
+   "num_ratings": 60000,
+   "image_url": null,
+   "description": "Use dice to build a thriving estate in 15th century France.",
+   "mechanics": [
+    "Dice Rolling",
+    "Tile Placement",
+    "Set Collection"
+   ],
+   "categories": [
+    "Dice",
+    "Medieval",
+    "Territory Building"
+   ]
+  },
+  {
+   "bgg_id": 65244,
+   "name": "Forbidden Island",
+   "year": 2010,
+   "min_players": 2,
+   "max_players": 4,
+   "best_players": [
+    4
+   ],
+   "min_time": 30,
+   "max_time": 30,
+   "weight": 1.73,
+   "avg_rating": 6.8,
+   "bayes_rating": 6.7,
+   "bgg_rank": 900,
+   "num_ratings": 60000,
+   "image_url": null,
+   "description": "Recover four treasures before the island sinks.",
+   "mechanics": [
+    "Cooperative Game",
+    "Hand Management",
+    "Set Collection",
+    "Variable Player Powers"
+   ],
+   "categories": [
+    "Adventure",
+    "Fantasy"
+   ]
+  },
+  {
+   "bgg_id": 181304,
+   "name": "Mysterium",
+   "year": 2015,
+   "min_players": 2,
+   "max_players": 7,
+   "best_players": [
+    5,
+    6
+   ],
+   "min_time": 42,
+   "max_time": 42,
+   "weight": 1.89,
+   "avg_rating": 7.3,
+   "bayes_rating": 7.1,
+   "bgg_rank": 350,
+   "num_ratings": 45000,
+   "image_url": null,
+   "description": "A ghost sends dreamlike visions to psychics who must solve a murder.",
+   "mechanics": [
+    "Cooperative Game",
+    "Communication Limits",
+    "Deduction"
+   ],
+   "categories": [
+    "Deduction",
+    "Horror",
+    "Murder/Mystery"
+   ]
+  },
+  {
+   "bgg_id": 282524,
+   "name": "Horrified",
+   "year": 2019,
+   "min_players": 1,
+   "max_players": 5,
+   "best_players": [
+    3
+   ],
+   "min_time": 60,
+   "max_time": 60,
+   "weight": 2.0,
+   "avg_rating": 7.5,
+   "bayes_rating": 7.3,
+   "bgg_rank": 240,
+   "num_ratings": 20000,
+   "image_url": null,
+   "description": "Cooperate to defeat classic movie monsters in a village.",
+   "mechanics": [
+    "Cooperative Game",
+    "Point to Point Movement",
+    "Action Points"
+   ],
+   "categories": [
+    "Horror",
+    "Adventure"
+   ]
+  },
+  {
+   "bgg_id": 225694,
+   "name": "Decrypto",
+   "year": 2018,
+   "min_players": 3,
+   "max_players": 8,
+   "best_players": [
+    6
+   ],
+   "min_time": 15,
+   "max_time": 45,
+   "weight": 1.82,
+   "avg_rating": 7.8,
+   "bayes_rating": 7.6,
+   "bgg_rank": 95,
+   "num_ratings": 30000,
+   "image_url": null,
+   "description": "Teams pass coded clues while trying to intercept the other team.",
+   "mechanics": [
+    "Team-Based Game",
+    "Communication Limits",
+    "Deduction"
+   ],
+   "categories": [
+    "Party Game",
+    "Word Game",
+    "Deduction",
+    "Spies/Secret Agents"
+   ]
+  },
+  {
+   "bgg_id": 46213,
+   "name": "Telestrations",
+   "year": 2009,
+   "min_players": 4,
+   "max_players": 8,
+   "best_players": [
+    8
+   ],
+   "min_time": 30,
+   "max_time": 30,
+   "weight": 1.03,
+   "avg_rating": 7.4,
+   "bayes_rating": 7.2,
+   "bgg_rank": 290,
+   "num_ratings": 30000,
+   "image_url": null,
+   "description": "Telephone with drawings: sketch, guess and laugh at the results.",
+   "mechanics": [
+    "Drawing",
+    "Simultaneous Action Selection"
+   ],
+   "categories": [
+    "Humor",
+    "Party Game"
+   ]
+  },
+  {
+   "bgg_id": 244521,
+   "name": "The Quacks of Quedlinburg",
+   "year": 2018,
+   "min_players": 2,
+   "max_players": 4,
+   "best_players": [
+    4
+   ],
+   "min_time": 45,
+   "max_time": 45,
+   "weight": 1.94,
+   "avg_rating": 7.8,
+   "bayes_rating": 7.6,
+   "bgg_rank": 85,
+   "num_ratings": 50000,
+   "image_url": null,
+   "description": "Brew potions by drawing ingredients from a bag, without exploding.",
+   "mechanics": [
+    "Push Your Luck",
+    "Deck, Bag, and Pool Building"
+   ],
+   "categories": [
+    "Medical",
+    "Fantasy"
+   ]
+  },
+  {
+   "bgg_id": 54043,
+   "name": "Jaipur",
+   "year": 2009,
+   "min_players": 2,
+   "max_players": 2,
+   "best_players": [
+    2
+   ],
+   "min_time": 30,
+   "max_time": 30,
+   "weight": 1.48,
+   "avg_rating": 7.5,
+   "bayes_rating": 7.4,
+   "bgg_rank": 190,
+   "num_ratings": 60000,
+   "image_url": null,
+   "description": "Two merchants trade goods to become the Maharaja's trader.",
+   "mechanics": [
+    "Set Collection",
+    "Hand Management",
+    "Open Drafting"
+   ],
+   "categories": [
+    "Card Game",
+    "Economic"
+   ]
+  },
+  {
+   "bgg_id": 2655,
+   "name": "Hive",
+   "year": 2001,
+   "min_players": 2,
+   "max_players": 2,
+   "best_players": [
+    2
+   ],
+   "min_time": 20,
+   "max_time": 20,
+   "weight": 2.33,
+   "avg_rating": 7.3,
+   "bayes_rating": 7.1,
+   "bgg_rank": 340,
+   "num_ratings": 35000,
+   "image_url": null,
+   "description": "An abstract two-player game of insects surrounding a queen bee.",
+   "mechanics": [
+    "Grid Movement",
+    "Hexagonal Grid",
+    "Tile Placement"
+   ],
+   "categories": [
+    "Abstract Strategy",
+    "Animals"
+   ]
+  },
+  {
+   "bgg_id": 312484,
+   "name": "Lost Ruins of Arnak",
+   "year": 2020,
+   "min_players": 1,
+   "max_players": 4,
+   "best_players": [
+    2,
+    3
+   ],
+   "min_time": 30,
+   "max_time": 120,
+   "weight": 2.91,
+   "avg_rating": 8.0,
+   "bayes_rating": 7.9,
+   "bgg_rank": 32,
+   "num_ratings": 45000,
+   "image_url": null,
+   "description": "Explore a jungle island with deck building and worker placement.",
+   "mechanics": [
+    "Deck, Bag, and Pool Building",
+    "Worker Placement",
+    "Hand Management"
+   ],
+   "categories": [
+    "Adventure",
+    "Exploration"
+   ]
+  },
+  {
+   "bgg_id": 366013,
+   "name": "Heat: Pedal to the Metal",
+   "year": 2022,
+   "min_players": 1,
+   "max_players": 6,
+   "best_players": [
+    5,
+    6
+   ],
+   "min_time": 30,
+   "max_time": 60,
+   "weight": 2.2,
+   "avg_rating": 8.0,
+   "bayes_rating": 7.8,
+   "bgg_rank": 48,
+   "num_ratings": 25000,
+   "image_url": null,
+   "description": "Manage speed and engine heat to win 1960s Grand Prix races.",
+   "mechanics": [
+    "Hand Management",
+    "Race",
+    "Push Your Luck"
+   ],
+   "categories": [
+    "Racing",
+    "Sports"
+   ]
+  },
+  {
+   "bgg_id": 373106,
+   "name": "Sky Team",
+   "year": 2023,
+   "min_players": 2,
+   "max_players": 2,
+   "best_players": [
+    2
+   ],
+   "min_time": 15,
+   "max_time": 15,
+   "weight": 2.0,
+   "avg_rating": 8.1,
+   "bayes_rating": 7.8,
+   "bgg_rank": 52,
+   "num_ratings": 25000,
+   "image_url": null,
+   "description": "Two pilots cooperate silently to land a plane.",
+   "mechanics": [
+    "Cooperative Game",
+    "Dice Rolling",
+    "Communication Limits"
+   ],
+   "categories": [
+    "Aviation / Flight"
+   ]
+  }
+ ]
+}

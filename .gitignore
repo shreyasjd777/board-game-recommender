@@ -1,0 +1,28 @@
+# Secrets: never commit real env files
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
+
+# Catalog import inputs and outputs (large, not ours to redistribute)
+backend/data/catalog*.json
+boardgames_ranks*
+games_detailed_info*.csv
